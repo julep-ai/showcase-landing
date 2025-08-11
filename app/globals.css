@@ -3,24 +3,91 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --card-background: #ffffff;
+  --border-color: #e5e7eb;
+  --teal-primary: #43807F;
+  --teal-hover: #366967;
+  --teal-light: #e6f2f2;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Gradient backgrounds */
+.gradient-teal {
+  background: var(--teal-primary);
+}
+
+.gradient-teal:hover {
+  background: var(--teal-hover);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--teal-primary), var(--teal-hover));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Soft gradient background */
+.gradient-bg {
+  background: linear-gradient(to bottom right, #f0fdfa, #ffffff, #f0f9ff);
+}
+
+/* Card styles */
+.card-shadow {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.card-shadow-hover {
+  transition: all 0.3s ease;
+}
+
+.card-shadow-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Teal button style */
+.btn-teal {
+  background-color: var(--teal-primary);
+  color: white;
+}
+
+.btn-teal:hover {
+  background-color: var(--teal-hover);
+}
+
+/* Custom utility classes for categories */
+.bg-blue-50 { background-color: rgb(239 246 255); }
+.text-blue-600 { color: rgb(37 99 235); }
+.border-blue-200 { border-color: rgb(191 219 254); }
+
+.bg-green-50 { background-color: rgb(240 253 244); }
+.text-green-600 { color: rgb(22 163 74); }
+.border-green-200 { border-color: rgb(187 247 208); }
+
+.bg-purple-50 { background-color: rgb(250 245 255); }
+.text-purple-600 { color: rgb(147 51 234); }
+.border-purple-200 { border-color: rgb(233 213 255); }
+
+.bg-orange-50 { background-color: rgb(255 247 237); }
+.text-orange-600 { color: rgb(234 88 12); }
+.border-orange-200 { border-color: rgb(254 215 170); }
+
+/* Teal category/badge colors */
+.bg-teal-50 { background-color: var(--teal-light); }
+.text-teal-700 { color: var(--teal-primary); }
+.border-teal-200 { border-color: #b4d4d3; }
+
+/* Pattern background */
+.pattern-dots {
+  background-image: radial-gradient(circle at 1px 1px, rgb(226, 232, 240) 1px, transparent 1px);
+  background-size: 20px 20px;
 }

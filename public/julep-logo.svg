@@ -1,0 +1,17 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M15 10C15 10 20 5 25 10C30 15 25 25 20 30C15 35 10 30 10 25C10 20 15 10 15 10Z" fill="url(#gradient1)" />
+  <path d="M25 10C25 10 30 5 35 10C40 15 35 25 30 30C25 35 20 30 20 25C20 20 25 10 25 10Z" fill="url(#gradient2)" />
+  
+  <text x="45" y="26" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#1a1a1a">julep</text>
+  
+  <defs>
+    <linearGradient id="gradient1" x1="10" y1="10" x2="25" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6" />
+      <stop offset="1" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="gradient2" x1="20" y1="10" x2="35" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B" />
+      <stop offset="1" stop-color="#DC2626" />
+    </linearGradient>
+  </defs>
+</svg>
