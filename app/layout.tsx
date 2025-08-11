@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: "Explore real-world AI applications built with Julep. From content generation to data analysis, discover what's possible with intelligent agents.",
   keywords: "AI agents, Julep, artificial intelligence, demos, showcase, machine learning",
   icons: {
-    icon: "/favicon.svg",
+    icon: "/julep.png",
   },
   openGraph: {
     title: "Julep AI Showcase",
