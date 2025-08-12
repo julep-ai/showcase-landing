@@ -2,6 +2,18 @@ import { UseCase } from './types';
 
 export const useCases: UseCase[] = [
   {
+    id: 'julep-assistant',
+    title: 'Julep AI Assistant',
+    description: 'Interactive documentation assistant with RAG capabilities. Self-improving through feedback loops, helps with writing workflows, debugging, and understanding Julep concepts.',
+    category: 'automation',
+    techStack: ['Julep SDK', 'Chainlit', 'Python', 'RAG'],
+    demoUrl: '/julep-assistant',
+    githubUrl: 'https://github.com/julep-ai/julep-assistant',
+    status: 'live',
+    featured: true,
+    icon: '🤖'
+  },
+  {
     id: 'hacker-news-generator',
     title: 'Hacker News Newsletter Generator',
     description: 'AI-powered tool that discovers and summarizes HackerNews stories based on your technology interests. Get personalized tech news digests.',
